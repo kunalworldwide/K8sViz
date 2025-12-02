@@ -1,0 +1,5 @@
+{
+  "name": "K8s Visualizer",
+  "description": "An interactive Kubernetes learning playground. Write YAML on the left, see the cluster state visualize in real-time on the right. Learn core concepts like Pods, Deployments, and Services.",
+  "requestFramePermissions": []
+}
